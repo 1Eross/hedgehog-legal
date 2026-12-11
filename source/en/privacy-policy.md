@@ -2,6 +2,8 @@
 
 *Effective Date: October 30, 2026*
 
+*Website analytics notice updated: December 11, 2026.*
+
 **1. Who is responsible for processing your data and how to contact us?**
 
 This Privacy Policy applies to all of our games, websites and related services, collectively referred here as our Services. Your continued use of the Services after the effective date will be subject to new Privacy Policy.\
@@ -12,7 +14,7 @@ For the purposes of Regulation (EU) 2016/679 (the "GDPR"), where applicable, Ind
 If you have any questions or concerns about this Privacy Policy, including those related to exercise any of your rights, please feel free to contact us.
 
 The data controller: Individual Entrepreneur Grigory Anatolyevich Aleksanin\
-Email: aologos@ya.ru
+Email: <!--email_off-->[aologos@ya.ru](mailto:aologos@ya.ru)<!--/email_off-->
 
 **2. WHAT PERSONAL DATA WE COLLECT AND WHY?**
 
@@ -145,7 +147,7 @@ a) Browser type;
 
 b) Information on the use of our website (for example, pages visited, geographical location, time spent on the website, online transactions);
 
-c) Cookie data (for more information please see our Cookie Notice;
+c) Cookie data (see [website analytics and cookies](#website-analytics) below);
 
 d) Preferences regarding online marketing; and/or
 
@@ -175,6 +177,16 @@ Where we use your email to communicate marketing information to you we will seek
 **D – How long do we keep your personal data?**
 
 We will keep your personal data only for as long as is necessary for the purposes for which it was collected in connection with your requests via our website or your use of our website.
+
+<h4 id="website-analytics">Website analytics and cookies</h4>
+
+**What we measure and why.** On this game’s landing page, we use Yandex Metrica only with your consent to understand how visitors find the site and which app-store buttons they use. It measures page visits, approved UTM campaign labels, and clicks to app stores. It does not measure app installs. We do not enable session replay, click maps, or automatic form tracking for this purpose.
+
+**What is shared.** If you accept analytics, the landing page sends Yandex the page address with only approved campaign labels and, when you click an app-store button, the corresponding store-click event. The landing page does not send its referrer, unrelated URL parameters, or form entries as part of these events. Yandex also receives standard network and device information, such as your IP address and browser details, and may use analytics cookies or similar storage where the browser allows it.
+
+**Your choice and storage.** If you decline or do not make a choice, the page does not load Yandex Metrica. You can still use the site and its store links. We use your browser’s local storage to remember your analytics choice for this website until you change it or clear the site’s data. To change your choice or withdraw consent, return to the landing page, select **Cookie Settings** in the footer, and choose **Reject analytics**. This stops further Metrica tracking from the site and attempts to remove analytics cookies the site can access. It does not undo processing that took place before withdrawal.
+
+**Provider and retention.** Yandex processes the analytics data to provide the Metrica service and may process it outside your country, including in Russia. See [Yandex’s Privacy Policy](https://yandex.com/legal/confidential/en/) for its processing, retention and transfers, and [Metrica’s cookie information](https://yandex.com/support/metrica/en/general/cookie-usage) for cookie purposes and lifetimes. We use analytics reports for as long as needed to evaluate website and campaign performance. For questions about these reports or to exercise your privacy rights, use the contact details in section 1.
 
 **2.4 JOB APPLICANTS**
 
