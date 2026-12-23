@@ -2,7 +2,7 @@
 
 *Effective Date: October 30, 2026*
 
-*Website analytics notice updated: December 11, 2026.*
+*Website analytics notice updated: December 23, 2026.*
 
 **1. Who is responsible for processing your data and how to contact us?**
 
@@ -180,13 +180,17 @@ We will keep your personal data only for as long as is necessary for the purpose
 
 <h4 id="website-analytics">Website analytics and cookies</h4>
 
-**What we measure and why.** On this game’s landing page, we use Yandex Metrica only with your consent to understand how visitors find the site and which app-store buttons they use. It measures page visits, approved UTM campaign labels, and clicks to app stores. It does not measure app installs. We do not enable session replay, click maps, or automatic form tracking for this purpose.
+**When tracking starts.** Yandex Metrica runs only if you accept cookies. On the English landing page, the VK Ads pixel (Top.Mail.Ru) also waits for acceptance. On the Russian landing page, if the banner says VK is on by default, VK records the visit when the page opens, before you choose. Otherwise both services wait for acceptance. A saved refusal keeps both services off.
 
-**What is shared.** If you accept analytics, the landing page sends Yandex the page address with only approved campaign labels and, when you click an app-store button, the corresponding store-click event. The landing page does not send its referrer, unrelated URL parameters, or form entries as part of these events. Yandex also receives standard network and device information, such as your IP address and browser details, and may use analytics cookies or similar storage where the browser allows it.
+**VK Ads (Top.Mail.Ru).** We use the pixel to measure ad performance. VK receives page views and may receive clicks on app-store buttons if those events are configured. Its script runs on the page and can read the full page address, including query parameters, the referring address, and information about your browser and device. It may store visitor identifiers in cookies and local storage to recognise repeat visits.
 
-**Your choice and storage.** If you decline or do not make a choice, the page does not load Yandex Metrica. You can still use the site and its store links. We use your browser’s local storage to remember your analytics choice for this website until you change it or clear the site’s data. To change your choice or withdraw consent, return to the landing page, select **Cookie Settings** in the footer, and choose **Reject analytics**. This stops further Metrica tracking from the site and attempts to remove analytics cookies the site can access. It does not undo processing that took place before withdrawal.
+**Yandex Metrica.** We measure visits and clicks on app-store buttons, not app installs. We send Yandex the page address with approved campaign labels and, for a store click, the name of the store. These events do not include other query parameters, the referring address or form entries. We do not enable session replay, click maps or automatic form tracking.
 
-**Provider and retention.** Yandex processes the analytics data to provide the Metrica service and may process it outside your country, including in Russia. See [Yandex’s Privacy Policy](https://yandex.com/legal/confidential/en/) for its processing, retention and transfers, and [Metrica’s cookie information](https://yandex.com/support/metrica/en/general/cookie-usage) for cookie purposes and lifetimes. We use analytics reports for as long as needed to evaluate website and campaign performance. For questions about these reports or to exercise your privacy rights, use the contact details in section 1.
+**Your choice.** Select **Accept cookies** to allow both services or **Decline cookies** to turn both off. You can still use the site and store links if you decline. To change your choice, open **Cookie Settings** in the footer. Your browser remembers the choice in local storage for this site until you change it or clear site data. A different domain or subdomain has its own setting.
+
+**Withdrawal.** If VK has already loaded, the page reloads when you decline. The site stops further tracking and tries to delete analytics cookies and local storage entries it can access. This cannot retract data already sent, including any initial VK page view, or remove cookies held on another domain.
+
+**Providers and retention.** When active, each provider receives your IP address and browser information and may process data outside your country, including in Russia. For details on processing, transfers and retention, see the [Mail services privacy policy](https://help.mail.ru/legal/terms/common/privacy/), [Top.Mail.Ru terms](https://help.mail.ru/legal/terms/top/), [Yandex’s Privacy Policy](https://yandex.com/legal/confidential/en/) and [Metrica’s cookie information](https://yandex.com/support/metrica/en/general/cookie-usage). We keep reports only as long as needed to assess site and campaign performance. For questions or to exercise your rights, contact us using the details in section 1.
 
 **2.4 JOB APPLICANTS**
 
