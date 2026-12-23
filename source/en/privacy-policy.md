@@ -184,9 +184,13 @@ We will keep your personal data only for as long as is necessary for the purpose
 
 **VK Ads (Top.Mail.Ru).** We use the pixel to measure ad performance. VK receives page views and may receive clicks on app-store buttons if those events are configured. Its script runs on the page and can read the full page address, including query parameters, the referring address, and information about your browser and device. It may store visitor identifiers in cookies and local storage to recognise repeat visits.
 
-**Yandex Metrica.** We measure visits and clicks on app-store buttons, not app installs. We send Yandex the page address with approved campaign labels and, for a store click, the name of the store. These events do not include other query parameters, the referring address or form entries. We do not enable session replay, click maps or automatic form tracking.
+**Yandex Metrica.** We measure visits and clicks on app-store buttons, not app installs. We send Yandex the page address and, for a store click, the name of the store. We do not enable session replay, click maps or automatic form tracking.
 
-**Your choice.** Select **Accept cookies** to allow both services or **Decline cookies** to turn both off. You can still use the site and store links if you decline. To change your choice, open **Cookie Settings** in the footer. Your browser remembers the choice in local storage for this site until you change it or clear site data. A different domain or subdomain has its own setting.
+**Page addresses.** When JavaScript is enabled, each active service receives the page address with all query parameters, including campaign labels and click identifiers. Do not include personal or sensitive information in links. Your browser determines which referring address to send when loading each service.
+
+**Your choice.** Select **Accept cookies** to allow both services or **Decline cookies** to turn both off. The site and store links remain available. Change your choice in **Cookie Settings** in the footer. Your browser stores the choice for this site in local storage and a first-party cookie (`hh_analytics`) for up to one year from the last visit. Local storage persists until changed or cleared. Each domain and subdomain has its own setting.
+
+**If JavaScript or storage is unavailable.** Without JavaScript, the site uses small images to count visits. The preference cookie controls these images: after a refusal neither loads, after acceptance both load, and without the cookie only VK loads. The server cannot read a choice stored only in local storage. With JavaScript enabled, VK can still load when local storage is unavailable unless a refusal is available. If your browser blocks or clears stored choices, you may need to choose again.
 
 **Withdrawal.** If VK has already loaded, the page reloads when you decline. The site stops further tracking and tries to delete analytics cookies and local storage entries it can access. This cannot retract data already sent, including any initial VK page view, or remove cookies held on another domain.
 
