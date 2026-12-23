@@ -180,7 +180,7 @@ We will keep your personal data only for as long as is necessary for the purpose
 
 <h4 id="website-analytics">Website analytics and cookies</h4>
 
-**When tracking starts.** On both the Russian and English landing pages, the VK Ads pixel (Top.Mail.Ru) is on by default and records your visit when the page opens, before you choose. Yandex Metrica runs only if you accept cookies. A saved refusal keeps both services off.
+**When tracking starts.** On both the Russian and English landing pages, the VK Ads pixel (Top.Mail.Ru) and Yandex Metrica start only after you accept cookies. Neither runs if you decline or have not made a choice. On return visits, the site uses your saved choice.
 
 **VK Ads (Top.Mail.Ru).** We use the pixel to measure ad performance. VK receives page views and may receive clicks on app-store buttons if those events are configured. Its script runs on the page and can read the full page address, including query parameters, the referring address, and information about your browser and device. It may store visitor identifiers in cookies and local storage to recognise repeat visits.
 
@@ -190,7 +190,7 @@ We will keep your personal data only for as long as is necessary for the purpose
 
 **Your choice.** Select **Accept cookies** to allow both services or **Decline cookies** to turn both off. The site and store links remain available. Change your choice in **Cookie Settings** in the footer. Your browser stores the choice for this site in local storage and a first-party cookie (`hh_analytics`) for up to one year from the last visit. Local storage persists until changed or cleared. Each domain and subdomain has its own setting.
 
-**If JavaScript or storage is unavailable.** Without JavaScript, the site uses small images to count visits. The preference cookie controls these images: after a refusal neither loads, after acceptance both load, and without the cookie only VK loads. The server cannot read a choice stored only in local storage. With JavaScript enabled, VK can still load when local storage is unavailable unless a refusal is available. If your browser blocks or clears stored choices, you may need to choose again.
+**If JavaScript or storage is unavailable.** Without JavaScript, the site loads visit-counting images for VK and Yandex Metrica only if the preference cookie records acceptance. The server cannot read a choice stored only in local storage. If your browser cannot save your choice in either cookies or local storage, both services stay off.
 
 **Withdrawal.** If VK has already loaded, the page reloads when you decline. The site stops further tracking and tries to delete analytics cookies and local storage entries it can access. This cannot retract data already sent, including any initial VK page view, or remove cookies held on another domain.
 
