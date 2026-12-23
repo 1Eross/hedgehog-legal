@@ -180,7 +180,7 @@ We will keep your personal data only for as long as is necessary for the purpose
 
 <h4 id="website-analytics">Website analytics and cookies</h4>
 
-**When tracking starts.** Yandex Metrica runs only if you accept cookies. On the English landing page, the VK Ads pixel (Top.Mail.Ru) also waits for acceptance. On the Russian landing page, if the banner says VK is on by default, VK records the visit when the page opens, before you choose. Otherwise both services wait for acceptance. A saved refusal keeps both services off.
+**When tracking starts.** On both the Russian and English landing pages, the VK Ads pixel (Top.Mail.Ru) is on by default and records your visit when the page opens, before you choose. Yandex Metrica runs only if you accept cookies. A saved refusal keeps both services off.
 
 **VK Ads (Top.Mail.Ru).** We use the pixel to measure ad performance. VK receives page views and may receive clicks on app-store buttons if those events are configured. Its script runs on the page and can read the full page address, including query parameters, the referring address, and information about your browser and device. It may store visitor identifiers in cookies and local storage to recognise repeat visits.
 
