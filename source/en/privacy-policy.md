@@ -2,7 +2,7 @@
 
 *The Hedgehog Tale · Updated December 24, 2026*
 
-This policy explains how we handle personal data in The Hedgehog Tale and on its website, as well as when we handle enquiries, work with business contacts or recruit staff. Individual Entrepreneur Grigory Anatolyevich Aleksanin, registered in the Russian Federation, is the data controller. For privacy enquiries, email [aologos@ya.ru](mailto:aologos@ya.ru).
+This policy explains how we handle personal data in The Hedgehog Tale and on its website, as well as when we handle enquiries or work with business contacts. Individual Entrepreneur Grigory Anatolyevich Aleksanin, registered in the Russian Federation, is the data controller. For privacy enquiries, email [aologos@ya.ru](mailto:aologos@ya.ru).
 
 ## For parents
 
@@ -24,9 +24,7 @@ We may collect, store, update and use personal data that relates to you or can i
 
 We may match your name, job title and business contact details with information about the organisation you represent. This helps us identify the right person to contact, check their authority to act, negotiate and perform contracts, and protect our rights in a dispute.
 
-**Job applications.** If you apply for a position, we may review your CV, education, work history and qualifications. In addition to information you provide, we may obtain references from people you name, information from a recruitment agency and details from public professional profiles. We use this information to assess your application and contact you about the position.
-
-Public availability does not mean that information is free to use for any purpose. We need a lawful basis to process it. Where the law requires consent, we seek it before processing begins. The use of public sources described here concerns business contacts and recruitment, not the collection of information about children who play The Hedgehog Tale.
+Public availability does not mean that information is free to use for any purpose. We need a lawful basis to process it. Where the law requires consent, we seek it before processing begins. The use of public sources described here concerns business contacts, not the collection of information about children who play The Hedgehog Tale.
 
 ## What MyTracker receives and why
 
@@ -70,7 +68,7 @@ Service providers may process information outside your country, including in Rus
 
 We keep personal data only as long as needed for the purposes described in this policy, unless the law requires us to keep it longer.
 
-How long we keep correspondence depends on when we resolve the enquiry and whether we need the records to settle a dispute. We keep business contacts’ details for the duration of the relationship and until we fulfil the related obligations. We keep applicants’ information until the selection process ends. Any further retention requires a separate lawful basis.
+How long we keep correspondence depends on when we resolve the enquiry and whether we need the records to settle a dispute. We keep business contacts’ details for the duration of the relationship and until we fulfil the related obligations.
 
 Removing the game from your device does not automatically erase records already sent to MyTracker. The lifetime of the cookie that stores your choice does not determine how long analytics services keep their records.
 
