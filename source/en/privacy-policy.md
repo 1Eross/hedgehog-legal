@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*The Hedgehog Tale · Updated December 24, 2026*
+*The Hedgehog Tale · Updated December 25, 2026*
 
 This policy explains how we handle personal data in The Hedgehog Tale and on its website, as well as when we handle enquiries or work with business contacts. Individual Entrepreneur Grigory Anatolyevich Aleksanin, registered in the Russian Federation, is the data controller. For privacy enquiries, email [aologos@ya.ru](mailto:aologos@ya.ru).
 
@@ -42,15 +42,19 @@ We do not request precise location for analytics or send MyTracker a separate re
 
 <h2 id="website-analytics">Website analytics and cookies</h2>
 
-**Consent to analytics.** VK Ads (Top.Mail.Ru) and Yandex Metrica start only after you select **Accept cookies**. Neither service runs before you make a choice or if you select **Decline cookies**. You can still use the site and follow links to app stores if you decline.
+**VK Ads pixel (opt-out).** The VK Ads pixel (Top.Mail.Ru) is on by default. It records your visit for ad measurement as soon as the page opens, before you choose, unless your browser has a saved refusal. Select **Decline cookies** to turn it off. This cannot undo a visit already sent to VK.
+
+**Yandex Metrica (opt-in).** Yandex Metrica starts only if you select **Accept cookies**. This also keeps VK on or turns it back on. **Decline cookies** turns both services off. You can still use the site and follow links to app stores.
 
 **Information the services receive.** Both services count visits. Yandex Metrica also records clicks on app store links and the name of the store selected. VK Ads may count these clicks to measure advertising. A click alone does not establish that someone installed the game. We do not use Yandex Metrica to record visitor sessions, map clicks or track forms automatically.
 
 The services may receive your IP address, browser and device information, the full page address including campaign labels and other details in the link, and the address of the previous page. VK may save identifiers in your browser to recognise repeat visits.
 
-**How long your choice lasts.** The site remembers your choice in a cookie for up to one year after your last visit. Your browser also keeps a copy until you change your settings or clear the site’s data. Each domain and subdomain saves your choice separately. If your browser cannot save your consent, analytics remain off.
+**How long your choice lasts.** The site remembers your choice in a first-party cookie (`hh_analytics`) for up to one year after your last visit. Your browser also keeps a copy in local storage until you change it or clear site data. Each domain and subdomain saves your choice separately. If the browser blocks or clears both storage methods, VK may start again on your next visit. Yandex stays off without a saved acceptance.
 
-**How to withdraw consent.** Open **Cookie Settings** at the bottom of the page and select **Decline cookies**. The website stops sending new information to these services and tries to clear the analytics data it can access in your browser. This does not erase information already sent or cookies belonging to other sites.
+**Without JavaScript.** The site uses small images to count visits. The server can read the preference cookie but not local storage. With no preference cookie, only the VK image loads. With acceptance, both images load. With a saved refusal in the cookie, neither loads.
+
+**How to opt out or change your choice.** Open **Cookie Settings** at the bottom of the landing page and select **Decline cookies**. The site stops sending new information to both services and tries to clear the analytics data it can access in your browser. This does not erase information already sent or cookies belonging to other sites.
 
 We keep reports for as long as we need them to assess the website and our advertising. For details about how the services use and store information, see [Mail services privacy policy](https://help.mail.ru/legal/terms/common/privacy/), [Top.Mail.Ru terms](https://help.mail.ru/legal/terms/top/), [Yandex’s Privacy Policy](https://yandex.com/legal/confidential/en/) and [Metrica’s cookie information](https://yandex.com/support/metrica/en/general/cookie-usage).
 
